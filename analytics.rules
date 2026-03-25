@@ -1,0 +1,13 @@
+rule "Moving Average + Trend"
+when
+  Item Temperature changed
+then
+  val avg = (Temperature.state as Number + Humidity.state as Number) / 2
+  AvgTemp.postUpdate(avg)
+
+  if (Temperature.state > 25) {
+    Trend.postUpdate("UP")
+  } else {
+    Trend.postUpdate("STABLE")
+  }
+end

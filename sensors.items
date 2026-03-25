@@ -1,0 +1,8 @@
+Number Temperature "Temperature [%.1f °C]"
+Number Humidity "Humidity [%.1f %%]"
+Number Pressure "Pressure [%.1f hPa]"
+Number CO2 "CO2 [ppm]"
+Number Light "Light [lx]"
+
+Number AvgTemp "Avg Temp"
+String Trend "Trend"

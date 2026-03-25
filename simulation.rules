@@ -1,0 +1,16 @@
+rule "Simulate Sensors"
+when
+  Time cron "0/10 * * * * ?"
+then
+  val temp = 20 + Math::random * 5
+  val hum = 40 + Math::random * 20
+  val pressure = 1000 + Math::random * 20
+  val co2 = 400 + Math::random * 50
+  val light = 300 + Math::random * 100
+
+  Temperature.postUpdate(temp)
+  Humidity.postUpdate(hum)
+  Pressure.postUpdate(pressure)
+  CO2.postUpdate(co2)
+  Light.postUpdate(light)
+end
